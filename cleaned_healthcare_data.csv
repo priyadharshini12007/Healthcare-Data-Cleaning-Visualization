@@ -1,0 +1,11 @@
+Patient_ID,Age,Gender,Department,Disease,Heart_Rate,Blood_Pressure
+101,25.0,Female,Cardiology,Heart Disease,80.0,120
+102,45.0,Male,Neurology,Migraine,75.0,130
+103,60.0,Female,Orthopedics,Arthritis,90.0,140
+104,35.0,Male,Cardiology,Hypertension,85.0,125
+105,,Female,Neurology,Migraine,78.0,118
+106,50.0,Male,Cardiology,Heart Disease,110.0,160
+107,65.0,Female,Orthopedics,Arthritis,88.0,135
+108,40.0,Male,Neurology,Epilepsy,,122
+109,30.0,Female,Cardiology,Hypertension,82.0,128
+110,55.0,Male,Orthopedics,Arthritis,95.0,145

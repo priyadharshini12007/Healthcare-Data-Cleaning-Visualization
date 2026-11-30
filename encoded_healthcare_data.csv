@@ -1,0 +1,11 @@
+Patient_ID,Age,Heart_Rate,Blood_Pressure,Gender_Female,Gender_Male,Department_Cardiology,Department_Neurology,Department_Orthopedics,Disease_Arthritis,Disease_Epilepsy,Disease_Heart Disease,Disease_Hypertension,Disease_Migraine
+101,25.0,80.0,120,1,0,1,0,0,0,0,1,0,0
+102,45.0,75.0,130,0,1,0,1,0,0,0,0,0,1
+103,60.0,90.0,140,1,0,0,0,1,1,0,0,0,0
+104,35.0,85.0,125,0,1,1,0,0,0,0,0,1,0
+105,,78.0,118,1,0,0,1,0,0,0,0,0,1
+106,50.0,110.0,160,0,1,1,0,0,0,0,1,0,0
+107,65.0,88.0,135,1,0,0,0,1,1,0,0,0,0
+108,40.0,,122,0,1,0,1,0,0,1,0,0,0
+109,30.0,82.0,128,1,0,1,0,0,0,0,0,1,0
+110,55.0,95.0,145,0,1,0,0,1,1,0,0,0,0
